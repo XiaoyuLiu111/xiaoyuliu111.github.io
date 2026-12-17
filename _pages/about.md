@@ -37,7 +37,7 @@ I'm a Ph.D. student at Simon Fraser University, advised by [Yuepeng Wang](https:
   
 [Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries (To Appear at ICLR 2027)](https://arxiv.org/pdf/2610.30843)
   
-Jialin Lu*, **Xiaoyu Liu***, Hengrui Luo, Rodrigo Stehling, Linxi Liu, Weiran Sun, Yuepeng Wang, Wuyang Chen
+*Jialin Lu, ***Xiaoyu Liu**, Hengrui Luo, Rodrigo Stehling, Linxi Liu, Weiran Sun, Yuepeng Wang, Wuyang Chen
 
 - We introduce Lean Finder V2, a semantic search framework for Mathlib that disambiguates user queries through complementary model-level adversarial training and input-level query rewriting. 
 
