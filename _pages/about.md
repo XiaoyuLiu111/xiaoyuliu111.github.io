@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I'm a Ph.D. student at Simon Fraser University, advised by [Yuepeng Wang](https://www.cs.sfu.ca/~yuepeng/). My research focuses on automated reasoning and program synthesis/verification. Currently, I am interested in using formal methods to systematically generate tests that expose discrepancies between LLM-generated Python programs and natural-language specifications. ⚡️⚡️ Looking for internships as Research Scientist or Research Engineer in 2027. 
+I'm a Ph.D. student at Simon Fraser University, advised by [Yuepeng Wang](https://www.cs.sfu.ca/~yuepeng/). My research focuses on automated reasoning and program synthesis/verification. Currently, I am interested in using formal methods to systematically generate tests that expose discrepancies between LLM-generated Python programs and natural-language specifications. 
 
 
 # 📖 Educations
@@ -30,6 +30,19 @@ I'm a Ph.D. student at Simon Fraser University, advised by [Yuepeng Wang](https:
 - *2022.01 - 2023.08*, Software Engineer, DataChat 
 
 # 📝 Publications 
+*Equal contribution
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/leanfinderv2.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries (To Appear at ICLR 2027)](https://arxiv.org/pdf/2610.30843)
+  
+Jialin Lu*, **Xiaoyu Liu***, Hengrui Luo, Rodrigo Stehling, Linxi Liu, Weiran Sun, Yuepeng Wang, Wuyang Chen
+
+- We introduce Lean Finder V2, a semantic search framework for Mathlib that disambiguates user queries through complementary model-level adversarial training and input-level query rewriting. 
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge"></div><img src='images/wkfl.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -38,7 +51,6 @@ I'm a Ph.D. student at Simon Fraser University, advised by [Yuepeng Wang](https:
 
 **Xiaoyu Liu**, Qikang Liu, Evan Dyce, Yuepeng Wang
 
-<!-- [**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=DhtAFkwAAAAJ&citation_for_view=DhtAFkwAAAAJ:ALROH1vI_8AC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> -->
 - We designed and built **DMiner**, a program synthesis tool that generates reliable graph queries from user intent. DMiner uses a **graph-mining-based structural inference technique** to infer query sketches from user demonstrations, enabling synthesis from lightweight specifications. It then applies a **graph-specific deductive reasoning framework** to identify and prune families of incorrect queries, together with **constraint optimization** to generate correct and concise query logic.
 </div>
 </div>
